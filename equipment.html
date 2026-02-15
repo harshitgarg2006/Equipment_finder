@@ -1,0 +1,25 @@
+<h2>Equipment Status</h2>
+
+<table border="1">
+<tr>
+<th>Lab</th>
+<th>Station</th>
+<th>Name</th>
+<th>ID</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+{% for e in items %}
+<tr>
+<td>{{e.lab}}</td>
+<td>{{e.station}}</td>
+<td>{{e.name}}</td>
+<td>{{e.code}}</td>
+<td>{{e.status}}</td>
+<td>
+<a href="/book/{{e.id}}">Request</a>
+</td>
+</tr>
+{% endfor %}
+</table>
